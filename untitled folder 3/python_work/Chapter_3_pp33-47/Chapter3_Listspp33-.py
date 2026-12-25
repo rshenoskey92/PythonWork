@@ -146,3 +146,16 @@ dogs.sort() ####.sort() sorts A-Z
 print(dogs)
 dogs.sort(reverse=True)
 print(dogs)
+
+###Sorting a List Temporarily with the sorted() function pp43
+cars = ['bmw', 'audi', 'toyota', 'subaru']
+
+print("Here is the original list:")
+print(cars)
+
+print("\nHere is the sorted list")
+print(sorted(cars)) ###Here sorted() sorts A to Z
+
+print("Here is the original list again:")
+print(cars)
+
