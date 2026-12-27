@@ -156,6 +156,103 @@ print(cars)
 print("\nHere is the sorted list")
 print(sorted(cars)) ###Here sorted() sorts A to Z
 
-print("Here is the original list again:")
+print("\nHere is the original list again:")
 print(cars)
 
+####Retry. REMINDER TO SAVE!!!!
+
+####Printing a List in Reverse Order pp44
+cars = ['bmw', 'audi', 'toyota', 'subaru']
+print(cars)
+
+cars.reverse() ##Reverses the order of the list
+print(cars)
+len(cars) ###len() counts the number of items in a list.
+print(len(cars))
+
+###Try it yo-self pp 45
+##3-8 Seeing Da World
+###3-8A, 3-8B
+locations = ['Traverse City', 'Petoskey', 'Charlevoix', 'Rosebush', 'Quaky Town']
+print(locations)
+###3-8C, 3-8D
+print(f'Problem 3.8 C/D: {sorted(locations)}') ###uses sorted() to print list in alphabetical order without modifying the actual list
+###3-8E
+print(f'Problem 3.8 E: {sorted(locations, reverse=True)}')
+print(f' Original Locations (3-8 F): {locations}')
+###3-8G USING REVERSE()!!!!
+locations.reverse()
+print(locations)
+locations.reverse()
+print(f' 3-8H (After two reverses): {locations}')
+####3-8I, using sort() to change list so it's stored in alphabetical order
+locations.sort()
+print(f'3-8 I: {locations}')
+locations.sort(reverse=True)
+print(f'3-8 J: {locations}')
+
+### 3-9.Dinner GUESTS pp45
+Guest_list = ['Starqueesha', 'Bon Bon', 'Jayquillin', 'Jemina', 'Shanaynay', 'Shanequa', 'Frodo', 'Gwendolynn']
+print(Guest_list)
+len(Guest_list)
+print(f'3-9: {len(Guest_list)} Homies')
+
+####3-10. EvErY Function CHAPTER ekwa-nsiing
+Rivers = ['Chippewa', 'Bear', 'Pine', 'Manistee', 'pizza']
+print(f'The original list of riverse with one funny one: {Rivers}')
+print(f'My favorite river is {Rivers[1]} River, located in Petoskey, MI.') ###Accessing Rivers from the list (pp34)
+print(f'If there was a Pizza River, {Rivers[4].title()} would be capitalized, but it is not a real river.') ###pp34
+print(f'{Rivers[-1].title()} exists, it does not always need to be capatalized, but it is not a real river, that we know of. But this line was invented for the Rivers[-1] case') ###pp34
+###Modifying Elements in a list pp36
+Rivers[4] = 'Cheboygan'
+print(Rivers)
+Rivers = ['Chippewa', 'Bear', 'Pine', 'Manistee', 'pizza']
+Rivers.append('Cheboygan') ###used .append() on pp 37
+print(Rivers)
+Rivers = []
+Rivers.append('Nile')
+Rivers.append('Spaghetti')
+Rivers.append('Chocolate')
+print(f'Build a river list for funsies:\n{Rivers})')
+Rivers.insert(0, 'Salad Bar') ###Used insert to add stuff into build a list
+print(Rivers)
+del Rivers[0]
+print(f'New list of niibina ziibi:\n{Rivers}')
+popped_rivers = Rivers.pop()
+print(Rivers)
+print(f'Popping them rivers:\n {popped_rivers}')
+Rivers.insert(0, 'chikorita')
+print(f'Added something extra: {Rivers}')
+number_one = Rivers.pop(0) ###Popped out Chikorita with an index location.
+print(number_one.title())
+print(f' If I were a pokemon trainer in the Jhoto region I would select {number_one.title()} as my starter pokemon.')
+print(Rivers)
+Rivers.remove('Spaghetti') ###Removed Spaghetti from the list using .remove()
+print(Rivers)
+Rivers = ['Chippewa', 'Bear', 'Pine', 'Manistee', 'pizza']
+print(f'Original Rivers List: {Rivers}')
+Not_a_River = 'pizza'
+Rivers.remove(Not_a_River)  
+print(Rivers)
+print(f'Let it be known that there is not a {Not_a_River.title()} River, but it is a funny name for a river. I would not want to swim in it though.')
+Rivers.sort() ###Organizes A to Z
+print(f'Rivers from A to Z:\n\t{Rivers}')
+Rivers.sort(reverse=True) ###Organizes Z to A
+print(f'Rivers from Z to A:\n\t{Rivers}')
+Rivers = ['Chippewa', 'Bear', 'Pine', 'Manistee', 'pizza']
+print(f'Here is the original list of rivers AGAIN:\n\t{Rivers}')
+Rivers_AtoZ = sorted(Rivers)
+print(f'Here is the sorted list:\n\t{Rivers_AtoZ}') ###Here sorted() sorts A to Z
+print("\nHere is the original list again:")
+print(f'\t{Rivers}')
+####Printing a List in Reverse Order pp44
+Rivers.reverse()
+print(f'Using the reverse command (pp44): {Rivers}')
+len(Rivers)
+print(f'The amount of rivers i.e. the length of rivers list (Using len()): {len(Rivers)}')
+
+###pp46 Avoiding Index Errors When Working with Lists
+### this will also be the Try it Yourself case on pp47 (Intentional Error)
+motorcycles = ['honda', 'yamaha', 'suzuki']
+print(motorcycles[-1]) ###This will give an index error because there is no position 3 in the list. The list only has positions 0, 1, and 2.
+###To fix the Index error, and you thought there were four positions use [-1]
