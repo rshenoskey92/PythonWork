@@ -1,5 +1,0 @@
-pizza2 = "Did you want anchovies?"
-print(pizza2)
-
-pizza2 = "No, I want cheese only on my Pizza. Thank you."
-print(pizza2)
